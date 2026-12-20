@@ -13,7 +13,9 @@ Use **Pictures of this place** on a result to open Commons Lens with that record
 - Grouped starting places across British Columbia, Nova Scotia, Atlantic Canada, Ontario/Quebec, the Prairies and the North; the three quick-start buttons remain compact.
 - Optional geolocation, adjustable 500 m–10 km search radius, local text filter and interactive map.
 - Wikipedia extracts, available article thumbnails, article links and exact source revision links.
-- Private saved places, reordering, removal and JSON export. Up to 200 saved places.
+- Jump to Stories, Map or My walk from any page. Browse eight stories at a time by distance or title. The local filter ignores accents and searches the title and excerpt.
+- The map keeps every matching pin across pages. Select a pin and choose **Read story** to move to the right page. **Show on map** opens the same pin from a story.
+- Save up to 200 places, reorder or remove them, and export your list as JSON. The list shows the straight-line distance from each preceding stop and their sum. It excludes travel to the first stop and any return trip. Paths, access and barriers can change actual walking distance.
 - Responsive list and map; the list remains useful if map tiles fail.
 
 ## Sources and meanings
@@ -24,7 +26,7 @@ Article text is attributed to Wikipedia contributors under CC BY-SA 4.0. Image l
 
 ## Privacy
 
-Place searches and chosen coordinates go to Wikipedia. The browser contacts OpenStreetMap for map tiles and Wikimedia for thumbnails. Location permission is requested only after pressing the location button. Saved places are stored under `coolcode:wikitrails:saved`; no accounts or server-side history. Clear the list to remove it, or export a portable copy. This shares an origin with other CoolCode tools but uses a separate storage key.
+Place searches and chosen coordinates go to Wikipedia. The browser contacts OpenStreetMap for map tiles and Wikimedia for thumbnails. Location permission is requested only after pressing the location button. List distances are computed on your device without a routing service. Saved places are stored under `coolcode:wikitrails:saved`; no accounts or server-side history. Clear the list to remove it, or export a portable copy. This shares an origin with other CoolCode tools but uses a separate storage key.
 
 ## Expand or customize
 

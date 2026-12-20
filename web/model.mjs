@@ -38,3 +38,17 @@ export function readSaved(raw) {
   }catch{return [];}
 }
 export function distanceText(m){return m<1000?`${Math.round(m)} m`:`${(m/1000).toFixed(1)} km`;}
+
+// Distances connect consecutive saved points only, in the visitor's chosen order.
+export function itinerary(stops) {
+  const legs=stops.slice(1).map((stop,i)=>distance(stops[i],stop));
+  return {legs,total:legs.reduce((sum,leg)=>sum+leg,0)};
+}
+
+export function browse(rows,query,order) {
+  const fold=text=>text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+  const term=fold(query.trim());
+  const visible=rows.filter(row=>fold(row.title+' '+row.extract).includes(term));
+  if (order==='name') visible.sort((a,b)=>a.title.localeCompare(b.title));
+  return visible;
+}

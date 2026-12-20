@@ -4,7 +4,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import json, shutil, tempfile, threading
 from urllib.parse import urlparse,parse_qs
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[1]
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
@@ -40,6 +40,36 @@ def main():
                 page.locator('#place').fill('Dartmouth');page.get_by_role('button',name='Find place',exact=True).click();page.locator('#place-options button').first.wait_for();page.locator('#place-options button').first.click()
                 page.locator('#filter').fill('');page.screenshot(path=str(screenshots/'desktop.png'),full_page=True)
                 page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.screenshot(path=str(screenshots/'mobile.png'),full_page=True)
+                # Make the last pin point to an article on the next page.
+                for i in range(3,11):
+                    payload['query']['pages'][str(i)]={'pageid':i,'title':f'Église {i:02d}','coordinates':[{'lat':44.65+i/1000,'lon':-63.57}]}
+                page.locator('#presets button').first.click()
+                expect(page.locator('.card')).to_have_count(8)
+                page.locator('#next').click()
+                expect(page.locator('#range')).to_have_text('Showing 9–10 of 10')
+                page.locator('.card .save').last.click()
+                page.locator('.card button',has_text='Show on map').last.click()
+                page.get_by_role('button',name='Read story',exact=True).click()
+                expect(page.locator('.card.selected')).to_be_focused()
+                expect(page.locator('.card.selected h3')).to_have_text('Église 10')
+                page.locator('#previous').click()
+                page.locator('.card .save').nth(1).click()
+                expect(page.locator('#jump-count')).to_have_text('3')
+                page.locator('.tabs a[href="#walk"]').click()
+                total=page.locator('#total').inner_text()
+                page.locator('#saved-list li').last.get_by_role('button',name='Earlier: Railway station').click()
+                assert total!=page.locator('#total').inner_text()
+                expect(page.locator('#saved-list li a').nth(1)).to_have_text('Railway station')
+                page.locator('#order').select_option('name')
+                expect(page.locator('.card h3').first).to_have_text('Église 03')
+                page.locator('#filter').fill('eglise')
+                expect(page.locator('#pages')).to_be_hidden()
+                page.locator('#filter').fill('nothing found')
+                page.get_by_role('button',name='Clear filter').click()
+                expect(page.locator('#range')).to_have_text('Showing 1–8 of 10')
+                page.reload()
+                expect(page.locator('#saved-list li a').nth(1)).to_have_text('Railway station')
+                expect(page.locator('#total')).to_be_visible()
                 assert not errors,errors;browser.close()
         finally:server.shutdown()
     print('Wiki Trails browser checks passed')

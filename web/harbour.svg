@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" fill="#192851">
+  <title>Halifax at sundown</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f6a099"/><stop offset=".68" stop-color="#ffda98"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#728ac2"/><stop offset="1" stop-color="#234274"/>
+    </linearGradient>
+    <pattern id="windows" width="15" height="13" patternUnits="userSpaceOnUse">
+      <rect width="7" height="8" x="2" y="2" fill="#ffdc96"/>
+    </pattern>
+    <pattern id="waves" width="137" height="27" patternUnits="userSpaceOnUse">
+      <path d="M4 4h39m12 0h7m11 10h62m-98 7h38" fill="none" stroke="#e6ebeb" stroke-width="2" opacity=".32"/>
+    </pattern>
+    <g id="lamp">
+      <path d="M-2 0v-50h4V0m-6-46-4-16 8-8 8 8-4 16"/>
+      <path d="M-5-60H5L2-49h-4Z" fill="#ffd997"/>
+    </g>
+    <g id="bird" fill="none" stroke="#273357" stroke-linecap="round" stroke-width="2.4">
+      <path d="M0 0q9-2 17 8Q23-1 33 1"/>
+    </g>
+    <g id="house">
+      <path d="M0 63V17L31-9 62 17v46" fill="#9a4057"/>
+      <path d="M62 63h65V17L96-9H31L62 17" fill="#5b3e68"/>
+      <path d="M-5 19 31-12h67l36 31H60L31-5 1 20"/>
+      <path fill="url(#windows)" d="M8 20h46v39H8zm60 2h53v38H68z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h820v300H0z"/>
+  <circle fill="#ff705e" cx="517" cy="126" r="91"/>
+  <path fill="#fff0c3" d="M0 82q26-20 50-9 29-16 41 0 13-4 28 2h72l-12 4H0M313 64h54q22-17 41-8 13-3 17 7h53l-42 3H313m285 35h87q12-15 25-9 23-21 41-4 21-3 28 12h41v4H598M0 24h110q21-18 41-9 22-4 34 9h54v3H0" opacity=".68"/>
+  <use href="#bird" x="340" y="34"/><use href="#bird" transform="translate(314 47) scale(.65)"/>
+  <use href="#bird" transform="translate(580 76) scale(.74)"/><use href="#bird" x="621" y="48"/>
+  <path fill="#bd7887" d="M0 148q96 7 180-6t183-1q50-6 135 7 41 6 77-2 47-13 104-14 72-30 141-16v74H0Z"/>
+  <path fill="#70618a" d="M0 152h50v-9h42v-6h17v13h45v17h193v-23h12v13h23v6h27v-10h33v-9h8v13h56v-5h31v-7h13v11h24v-6h10v-6h7v6h13v8h28v-21h15v8h23v-23h12v14h9v-29h14v29h41v-5h32v-8h22v5h40v52H0"/>
+  <!-- Suspension bridge and skyline across the water -->
+  <g stroke="#424876" fill="none">
+    <path d="M442 169q70-6 157-81 35 54 156-15 30 23 65 28m-341 67 341-34" stroke-width="2.5"/>
+    <path d="M599 180V84m156 96V69" stroke-width="5"/>
+    <path d="M514 161v-13m14 12v-19m14 18v-28m14 25v-34m14 33v-44m14 43v-54m30 52v-50m14 49v-43m14 42v-41m14 39v-40m14 38v-38m14 36v-41m14 40v-45m14 43V96m14 44V89m14 48V81m30 54V84m14 51V93m14 41v-34"/>
+  </g>
+  <path fill="#424876" d="M0 139h219v-28h19v25h9V87h30v53h18v-24h19v30h36v8h17v-23h11v36h33v-7h21v14h158v-6h96v-8h43v-7h23v10h68v21H0"/>
+  <path fill="url(#sea)" d="M0 178h820v122H0z"/>
+  <path fill="url(#waves)" d="M0 178h820v122H0z"/>
+  <path fill="#ffc989" d="M430 180h178l-53 6h-92zm36 10h132v4H466zm-20 13h124l-40 5h-74zm-43 15h135v3H403zm65 13h125l-52 4h-72zm-36 12h95l32 3H432zm57 17h71v3h-71zm-42 19h44v2h-44z"/>
+  <!-- Pier and warehouse roofs -->
+  <path d="M0 112h35V71h38v72h60V84h44v82h125v18H0" fill="#31355f"/>
+  <path d="M7 129h151v61H7m34-113h25v60H41z" fill="url(#windows)"/>
+  <use href="#house" x="283" y="136"/><use href="#house" transform="translate(96 121) scale(1.37)"/>
+  <path d="M0 184h295v10h130v10H0zm278 16h12v21h-12zm44 0h10v20h-10zm75 0h12v18h-12z"/>
+  <!-- Old Town Clock -->
+  <path d="M160 141v-32h15V82h8V55h30v27h8v27h18v33" fill="#fff0c3"/>
+  <path d="M154 111h91l-25-18h-45zm17-27h54l-11-10h-32zm6-29h42q-15-11-20-28-6 19-22 28M187 93v-7h5v7zm17 0v-7h5v7z"/>
+  <path stroke="#192851" stroke-width="2" d="M199 39V15m0 50v-6m0 6 5 3"/>
+  <circle cx="198.5" cy="65" r="9.5" stroke="#192851" stroke-width="2" fill="none"/>
+  <path d="M198 14h20l-5 4 5 4h-20" fill="#bc4149"/>
+  <path d="M158 116h83v24h-83" fill="url(#windows)"/>
+  <use href="#house" transform="translate(-66 147) scale(2)"/>
+  <path d="M0 219h262l51 18H0zm39 18h19v43H39zm169 0h17v38h-17z"/>
+  <path d="M0 219h260" stroke="#e48566" stroke-width="5"/>
+  <use href="#lamp" transform="translate(244 218) scale(1.25)"/>
+  <!-- Two-masted schooner -->
+  <path d="M569 228h174l-30 15h-112zm-24-9 76 9v5l-70-10"/>
+  <path stroke="#192851" stroke-width="3" d="M633 229V87m56 141V117"/>
+  <path fill="#fff3cb" d="M629 109q-26 69-69 105l69 4zm10 3v106l46 1-4-49zm55 25v81h49z"/>
+  <path fill="#ff875f" d="M631 86v9l-38-5zm56 31v8l-26-4z"/>
+  <path fill="#bbccdb" opacity=".52" d="M591 247h149v2h-83l-22 5h-31zm42 18h79v2h-79z"/>
+  <!-- Foreground timber quay -->
+  <path d="M0 268 165 253l77 47H0zm820-12-98 44h98zM136 265v-42h18v40zm-68 14v-45h21v41z"/>
+  <path fill="none" stroke="#17284d" stroke-width="4" d="M0 242q45 46 79-2 34 39 67-12 76 64 134 34"/>
+</svg>
