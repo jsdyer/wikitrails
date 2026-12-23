@@ -50,4 +50,4 @@ For browser checks, install `tests/browser-requirements.txt` and Chromium in CI 
 
 ## Integration scope
 
-This round only changes the ten new repositories. `tool.json` is ready for the catalogue; shared hub registration and watchdog inventory changes are coordinated outside this repository. The app itself has no periodic collection and needs no Worker handler.
+The CoolCode hub lists Wiki Trails in its catalogue and records this repository with no scheduled workflows. The app itself has no periodic collection and needs no Worker handler.
